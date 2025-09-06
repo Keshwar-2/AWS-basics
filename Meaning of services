@@ -1,0 +1,31 @@
+First let's know the basic before going for practical
+
+1. IAM (Identity and Access Management)
+- What: Manage users, roles, and permissions securely.
+- Why: Controls who can do what in AWS; secures resources.
+- How: Create users/groups/roles via Console or CLI; assign policies; enable MFA.
+
+2. EC2 (Elastic Compute Cloud)
+- What: Virtual servers in the cloud.
+- Why: Run apps, host services, scalable compute power.
+- How: Launch instances, select AMI, configure security groups, SSH into servers.
+
+3. S3 (Simple Storage Service)
+- What: Scalable object storage for files and backups.
+- Why: Store any amount of data, highly durable and accessible.
+- How: Create buckets, upload/download objects, set permissions and lifecycle rules.
+
+4. ECS (Elastic Container Service)
+- What: Managed container orchestration service for Docker containers.
+- Why: Deploy, manage containers without managing servers.
+- How: Define task definitions, create clusters, run services.
+
+5. EKS (Elastic Kubernetes Service)
+- What: Managed Kubernetes cluster service.
+- Why: Run Kubernetes workloads without managing master nodes.
+- How: Create EKS cluster, configure worker nodes, deploy apps via kubectl.
+
+6. Lambda (Serverless Functions)
+- What: Run code without provisioning servers.
+- Why: Event-driven, scales automatically, pay per execution.
+- How: Write functions, configure triggers (API Gateway, S3, CloudWatch), monitor logs.
